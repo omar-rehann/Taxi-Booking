@@ -6,7 +6,6 @@ import "./styles/all.css"
 import "leaflet/dist/leaflet.css";
 import { Toaster } from "sonner";
 
-
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
